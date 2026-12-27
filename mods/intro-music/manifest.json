@@ -1,0 +1,16 @@
+{
+  "id": "intro-music",
+  "name": "Intro Music",
+  "author": "Andrew Silva",
+  "version": "1.2.0",
+  "gameUpdate": "1.0.141.55564",
+  "toolVersion": "Football Mod Manager 0.1.1227",
+  "category": "audio",
+  "description": "Plays your own MP3 with the launch video until you press Start. Can also replace the first loading picture.",
+  "requires": [],
+  "conflictsWith": [],
+  "touches": [],
+  "proxyDlls": [],
+  "gameDlls": ["IntroMusic.dll"],
+  "package": "dist/intro-music-1.2.0.zip"
+}

@@ -6,3 +6,15 @@ ModData/
 .env*
 .DS_Store
 Thumbs.db
+
+# Personal media: never upload (repo is public)
+assets/intro/
+*.mp3
+*.mp4
+*.webm
+*.m4a
+
+# Editor projects can contain game footage and EA assets
+*.faproj
+*.mod
+*.dll

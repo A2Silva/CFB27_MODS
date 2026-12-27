@@ -1,0 +1,8 @@
+dist/
+node_modules/
+*.fbmod
+ModData/
+*.log
+.env*
+.DS_Store
+Thumbs.db

@@ -1,0 +1,6 @@
+{
+  "id": "intro",
+  "version": "1.0.0",
+  "gameUpdate": "1.0.141.55564",
+  "mods": { "intro-video": "1.0.0", "intro-music": "1.2.0" }
+}

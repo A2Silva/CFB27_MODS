@@ -1,0 +1,21 @@
+{
+  "id": "intro-video",
+  "name": "Intro Video",
+  "author": "Andrew Silva",
+  "version": "1.0.0",
+  "gameUpdate": "1.0.141.55564",
+  "toolVersion": "Football Mod Manager 0.1.1196",
+  "category": "video",
+  "description": "Replaces the 10 launch videos and the cover art on the prep and Start screens.",
+  "requires": [],
+  "conflictsWith": [],
+  "touches": [
+    "content/fmv/ui/bootflow/cfb27_bf_*",
+    "content/ui/splashscreen/splashscreen",
+    "content/ui/splashscreen/splashscreeng5",
+    "common/ui/art_screen/pressstart/pressstart.ast"
+  ],
+  "proxyDlls": [],
+  "gameDlls": [],
+  "package": "releases/intro-1.0.0/intro-video-1.0.0.mod"
+}

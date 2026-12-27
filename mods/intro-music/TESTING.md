@@ -18,5 +18,5 @@
 - [x] Start time lines up with the video (v1.1.0)
 - [x] Stops at the Start screen with a controller (PlayStation)
 - [x] First loading picture is replaced (v1.1.0)
-- [ ] Song starts with no noticeable delay (v1.2.0)
+- [x] Song starts with no noticeable delay (v1.2.0)
 - [ ] Offline dynasty loads and plays normally
